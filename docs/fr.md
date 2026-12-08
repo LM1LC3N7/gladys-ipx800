@@ -266,3 +266,5 @@ pas. Ils reviennent à la première lecture réussie.
   mise à la même adresse ne se distingue pas (l’API V4 ne donne pas
   d’adresse MAC).
 - http seulement (l’IPX800 répond en http sur le réseau local).
+
+GCE Electronics et son logo sont des marques de GCE Electronics SAS. Cette intégration est non officielle, sans lien avec GCE Electronics SAS ni approuvée par GCE Electronics SAS.

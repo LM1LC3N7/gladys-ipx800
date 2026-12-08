@@ -243,3 +243,5 @@ a Scan does not bring them back. They come back at the first good read.
   devices" (two clicks) is needed; and another V4 put at the same address
   cannot be told apart (the V4 API gives no MAC address).
 - http only (the IPX800 answers http on the local network).
+
+GCE Electronics and its logo are trademarks of GCE Electronics SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by GCE Electronics SAS.

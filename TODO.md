@@ -476,3 +476,4 @@ gladys-ecodevices-ed3 8b59dc6, gladys-ecodevices-rt2 7ba14dc).
 
 - m1: test the 2.5 s cap for the Off of a V5 with no ids yet (slow first read; reviewer's p16-slow-first-read.mjs, mutant P16).
 - Docs: the "back at the top, nothing sent until Rattacher" refusal is listed under "it is proven that"; it is a rule, not a proof.
+- 2026-12-08 — Logo: permitted; header logo of https://www.gce-electronics.com/ (https://www.gce-electronics.com/wp-content/uploads/2026/08/GCE-electronics-logo-V2-1.png, 800x418, copied as is to assets/logo.png); https://www.gce-electronics.com/mentions-legales/ only has a general protection of the site (graphic charter included), no clause aimed at logos or marks; no brand or press page found; holder read in the same page: GCE ELECTRONICS, SAS.
